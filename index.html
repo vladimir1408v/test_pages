@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Для Кристины</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #fad0c4);
+      overflow: hidden;
+      color: white;
+    }
+
+    .card {
+      position: relative;
+      max-width: 520px;
+      width: 90%;
+      padding: 50px 35px;
+      text-align: center;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      animation: fadeIn 1.5s ease;
+      z-index: 2;
+    }
+
+    .heart {
+      font-size: 80px;
+      margin-bottom: 20px;
+      animation: pulse 1.4s infinite;
+      text-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 18px;
+      letter-spacing: 1px;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    p {
+      font-size: 22px;
+      line-height: 1.5;
+      opacity: 0.95;
+    }
+
+    .name {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 30px;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 0 0 18px rgba(255, 255, 255, 0.9);
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -50px;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 24px;
+      animation: floatUp 8s linear infinite;
+    }
+
+    .floating-heart:nth-child(1) {
+      left: 10%;
+      animation-delay: 0s;
+      font-size: 22px;
+    }
+
+    .floating-heart:nth-child(2) {
+      left: 25%;
+      animation-delay: 2s;
+      font-size: 34px;
+    }
+
+    .floating-heart:nth-child(3) {
+      left: 50%;
+      animation-delay: 4s;
+      font-size: 26px;
+    }
+
+    .floating-heart:nth-child(4) {
+      left: 70%;
+      animation-delay: 1s;
+      font-size: 38px;
+    }
+
+    .floating-heart:nth-child(5) {
+      left: 85%;
+      animation-delay: 3s;
+      font-size: 24px;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.18);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 34px;
+      }
+
+      p {
+        font-size: 19px;
+      }
+
+      .heart {
+        font-size: 65px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="floating-heart">❤</div>
+  <div class="floating-heart">❤</div>
+  <div class="floating-heart">❤</div>
+  <div class="floating-heart">❤</div>
+  <div class="floating-heart">❤</div>
+
+  <div class="card">
+    <div class="heart">❤</div>
+    <h1>Люблю тебя</h1>
+    <p>
+      Ты самая прекрасная, нежная и любимая.
+      <br />
+      Каждый день с тобой — это счастье.
+    </p>
+    <div class="name">Кристина</div>
+  </div>
+
+</body>
+</html>
